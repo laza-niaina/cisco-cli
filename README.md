@@ -2,10 +2,11 @@
 
 **Outil en ligne de commande** pour la consultation des résultats d'examens officiels du **Ministère de l'Éducation Nationale de Madagascar**.
 
-Consultez les résultats du **CEPE** et du **BEPC** directement depuis votre terminal, sans navigateur.
+Consultez les résultats du **CEPE**, du **BEPC** et du **CAE/EP2026** directement depuis votre terminal, sans navigateur.
 
-> **⚠️ Usage personnel uniquement — Personal use only.**  
-> Ce projet est à usage privé. Toute utilisation commerciale ou redistribution publique est interdite.
+> **⚠️ Avis — Données du MEN**  
+> Ce projet permet d'accéder aux données publiques du Ministère de l'Éducation Nationale de Madagascar.  
+> Les données consultées via cet outil restent la propriété du MEN. Veuillez respecter leurs conditions d'utilisation.
 
 ## Fonctionnalités
 
