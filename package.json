@@ -1,0 +1,21 @@
+{
+  "name": "cisco-cli",
+  "version": "1.0.0",
+  "description": "Outil en ligne de commande pour la consultation des résultats d'examens du Ministère de l'Éducation Nationale de Madagascar (CEPE, BEPC)",
+  "license": "MIT",
+  "author": "Laza <laza-niaina>",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "cisco": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.18.0"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^5.4.3"
+  }
+}
